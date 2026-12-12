@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Put your public server link here (for example https://desktop-xxxx.tailxxxx.ts.net) so the app opens it without asking. Leave empty to ask on first launch. -->
+    <string name="https://desktop-ncrcgq4.tailc517dd.ts.net" translatable="false"></string>
+</resources>
